@@ -1,0 +1,60 @@
+[
+  {
+    "분류코드": "L0000000010007",
+    "분류명": "국가공무원 인사",
+    "법령종류": "법령",
+    "internal_key": "vcode_인사_국가",
+    "api_target": "couseLs",
+    "api_lj": "jo"
+  },
+  {
+    "분류코드": "L0000000010015",
+    "분류명": "국가공무원 복무윤리",
+    "법령종류": "법령",
+    "internal_key": "vcode_복무_국가",
+    "api_target": "couseLs",
+    "api_lj": "jo",
+    "note": "김영란법(청탁금지법)·공직자윤리법 등"
+  },
+  {
+    "분류코드": "L0000000010023",
+    "분류명": "국가공무원 징계소청고충",
+    "법령종류": "법령",
+    "internal_key": "vcode_징계_소청_국가",
+    "api_target": "couseLs",
+    "api_lj": "jo"
+  },
+  {
+    "분류코드": "L0000000010027",
+    "분류명": "국가공무원 보수연금재해",
+    "법령종류": "법령",
+    "internal_key": "vcode_보수_연금_국가",
+    "api_target": "couseLs",
+    "api_lj": "jo"
+  },
+  {
+    "분류코드": "L0000000010031",
+    "분류명": "지방공무원",
+    "법령종류": "법령",
+    "internal_key": "vcode_지방공무원",
+    "api_target": "couseLs",
+    "api_lj": "jo",
+    "profile_flag": "local"
+  },
+  {
+    "분류코드": "L0000000010035",
+    "분류명": "특수직공무원",
+    "법령종류": "법령",
+    "internal_key": "vcode_특수직",
+    "api_target": "couseLs",
+    "api_lj": "jo"
+  },
+  {
+    "분류코드": "A0000000010019",
+    "분류명": "국가공무원 복무징계예규",
+    "법령종류": "행정규칙",
+    "internal_key": "vcode_예규_인사혁신",
+    "api_target": "admrul",
+    "api_lj": null
+  }
+]

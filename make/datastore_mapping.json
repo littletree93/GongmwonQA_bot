@@ -1,0 +1,25 @@
+{
+  "datastore_name": "civil_servant_bot_profiles",
+  "primary_key": "chat_id",
+  "record_schema": {
+    "chat_id": "string",
+    "profile": "national|local|mixed",
+    "flags_local": "boolean",
+    "flags_police": "boolean",
+    "flags_fire": "boolean",
+    "flags_education": "boolean",
+    "flags_court_prosecution": "boolean",
+    "law_vcodes": "array",
+    "onboarding_complete": "boolean",
+    "language": "string"
+  },
+  "make_module_mapping": {
+    "get_profile": "Data store > Get a record",
+    "upsert_profile": "Data store > Add/replace a record"
+  },
+  "webhook_alternative": {
+    "get": "GET {{WEBHOOK_BASE}}/profile/{{chat_id}}",
+    "onboarding": "POST {{WEBHOOK_BASE}}/onboarding",
+    "ask": "POST {{WEBHOOK_BASE}}/ask"
+  }
+}

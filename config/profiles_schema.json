@@ -1,0 +1,21 @@
+{
+  "$schema": "user profile for telegram/make bot",
+  "fields": {
+    "chat_id": { "type": "string", "required": true },
+    "profile": {
+      "type": "string",
+      "enum": ["national", "local", "mixed"],
+      "default": "national"
+    },
+    "flags": {
+      "local": { "type": "boolean", "default": false },
+      "police": { "type": "boolean", "default": false },
+      "fire": { "type": "boolean", "default": false },
+      "education": { "type": "boolean", "default": false },
+      "court_prosecution": { "type": "boolean", "default": false }
+    },
+    "law_vcodes": { "type": "array", "items": { "type": "string" } },
+    "onboarding_complete": { "type": "boolean", "default": false },
+    "language": { "type": "string", "default": "ko" }
+  }
+}

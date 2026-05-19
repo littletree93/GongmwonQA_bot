@@ -1,0 +1,159 @@
+{
+  "description": "프로필별 답변 검증용 골든 질문 20건",
+  "profiles": {
+    "national_mvp": {
+      "profile": "national",
+      "flags": {}
+    },
+    "local": {
+      "profile": "local",
+      "flags": { "local": true }
+    },
+    "police": {
+      "profile": "national",
+      "flags": { "police": true }
+    }
+  },
+  "questions": [
+    {
+      "id": "Q01",
+      "question": "연가·병가·특별휴가 기준과 일수는 어떻게 되나요?",
+      "expected_subtopic": "휴가",
+      "expected_laws": ["국가공무원 복무규정", "국가공무원 복무규칙"],
+      "profile": "national_mvp"
+    },
+    {
+      "id": "Q02",
+      "question": "공가의 종류와 승인 절차를 알려주세요.",
+      "expected_subtopic": "휴가",
+      "expected_laws": ["국가공무원 복무규정"],
+      "profile": "national_mvp"
+    },
+    {
+      "id": "Q03",
+      "question": "겸직 허가 요건과 금지되는 겸직은 무엇인가요?",
+      "expected_subtopic": "겸직",
+      "expected_laws": ["국가공무원법", "국가공무원 복무규정"],
+      "profile": "national_mvp"
+    },
+    {
+      "id": "Q04",
+      "question": "외부강의 신고와 사례금 한도는 어떻게 되나요?",
+      "expected_subtopic": "복무",
+      "expected_laws": ["국가공무원 복무규정", "부정청탁 및 금품등 수수의 금지에 관한 법률"],
+      "profile": "national_mvp"
+    },
+    {
+      "id": "Q05",
+      "question": "징계의 종류와 의결 정족수는?",
+      "expected_subtopic": "징계",
+      "expected_laws": ["국가공무원법", "공무원 징계령"],
+      "profile": "national_mvp"
+    },
+    {
+      "id": "Q06",
+      "question": "정직과 강등의 차이와 징계양정 기준을 알려주세요.",
+      "expected_subtopic": "징계",
+      "expected_laws": ["공무원 징계령"],
+      "profile": "national_mvp"
+    },
+    {
+      "id": "Q07",
+      "question": "소청 제기 기한과 소청심사위원회는 어디인가요?",
+      "expected_subtopic": "소청",
+      "expected_laws": ["소청절차규정"],
+      "profile": "national_mvp"
+    },
+    {
+      "id": "Q08",
+      "question": "징계처분에 불복할 때 행정심판을 할 수 있나요?",
+      "expected_subtopic": "소청",
+      "expected_laws": ["행정심판법", "소청절차규정"],
+      "profile": "national_mvp"
+    },
+    {
+      "id": "Q09",
+      "question": "공무원 고충처리 절차는 어떻게 되나요?",
+      "expected_subtopic": "고충",
+      "expected_laws": ["공무원고충처리규정"],
+      "profile": "national_mvp"
+    },
+    {
+      "id": "Q10",
+      "question": "5급 일반임용시험 응시 자격 요건은?",
+      "expected_subtopic": "임용",
+      "expected_laws": ["국가공무원법", "공무원임용령"],
+      "profile": "national_mvp"
+    },
+    {
+      "id": "Q11",
+      "question": "승진유예 사유와 기간은?",
+      "expected_subtopic": "승진",
+      "expected_laws": ["국가공무원법", "공무원임용령"],
+      "profile": "national_mvp"
+    },
+    {
+      "id": "Q12",
+      "question": "성과평가 결과가 인사에 어떻게 반영되나요?",
+      "expected_subtopic": "평가",
+      "expected_laws": ["공무원 성과평가 등에 관한 규정"],
+      "profile": "national_mvp"
+    },
+    {
+      "id": "Q13",
+      "question": "명예퇴직수당 지급 요건은?",
+      "expected_subtopic": "보수",
+      "expected_laws": ["국가공무원 명예퇴직수당 등 지급 규정"],
+      "profile": "national_mvp"
+    },
+    {
+      "id": "Q14",
+      "question": "공무원연금 퇴직급여 수령 연령은?",
+      "expected_subtopic": "연금",
+      "expected_laws": ["공무원연금법"],
+      "profile": "national_mvp"
+    },
+    {
+      "id": "Q15",
+      "question": "음주운전으로 징계받을 때 양정 참고 기준은?",
+      "expected_subtopic": "징계",
+      "expected_laws": ["공무원 징계령", "국가공무원 복무·징계 관련 예규"],
+      "profile": "national_mvp"
+    },
+    {
+      "id": "Q16",
+      "question": "성희롱·성폭력 비위 시 징계와 인사조치는?",
+      "expected_subtopic": "징계",
+      "expected_laws": ["성희롱ㆍ성폭력 근절을 위한 공무원 인사관리규정"],
+      "profile": "national_mvp"
+    },
+    {
+      "id": "Q17",
+      "question": "지방공무원 징계와 국가공무원 징계 절차 차이는?",
+      "expected_subtopic": "지방",
+      "expected_laws": ["지방공무원 징계 및 소청 규정", "공무원 징계령"],
+      "profile": "local"
+    },
+    {
+      "id": "Q18",
+      "question": "지방공무원 연가 규정은 국가공무원과 다른가요?",
+      "expected_subtopic": "휴가",
+      "expected_laws": ["지방공무원 복무규정"],
+      "profile": "local"
+    },
+    {
+      "id": "Q19",
+      "question": "경찰공무원 징계령상 징계 종류는?",
+      "expected_subtopic": "경찰",
+      "expected_laws": ["경찰공무원 징계령"],
+      "profile": "police"
+    },
+    {
+      "id": "Q20",
+      "question": "공무원 징계 소청 관련 판례를 찾아주세요.",
+      "expected_intent": "prec",
+      "expected_subtopic": "소청",
+      "profile": "national_mvp"
+    }
+  ]
+}

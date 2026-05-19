@@ -1,0 +1,20 @@
+# Render Blueprint — 이 저장소(GongmwonQA_bot) 루트에 연결
+# Dashboard: New > Blueprint > GitHub 저장소 선택
+
+services:
+  - type: web
+    name: gongmwon-qa-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: cd code && uvicorn webhook_app:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.9"
+      - key: LAW_OC
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: WEBHOOK_SECRET
+        sync: false
